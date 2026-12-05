@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Class - SMS</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%AB%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/common.js"></script>
+</head>
+<body>
+    <header>
+        <h1>School Management System</h1>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Manage Class</h2>
+            <p id="className"></p>
+
+            <h3>Students</h3>
+            <div id="studentsList"></div>
+            <label for="newStudent">Add student</label>
+            <input type="text" id="newStudent" placeholder="Full name">
+            <button id="addStudentBtn">Add Student</button>
+
+            <h3>Parent logins</h3>
+            <div id="parentLinks"></div>
+            <label for="parentEmail">Parent email (must match a parent login)</label>
+            <input type="email" id="parentEmail">
+            <label for="parentChild">Child</label>
+            <select id="parentChild"></select>
+            <button id="linkParentBtn">Link Parent</button>
+
+            <h3>Student logins</h3>
+            <div id="studentLinks"></div>
+            <label for="studentEmail">Student email (must match a student login)</label>
+            <input type="email" id="studentEmail">
+            <label for="studentChild">Student</label>
+            <select id="studentChild"></select>
+            <button id="linkStudentBtn">Link Student</button>
+
+            <p id="status" class="message" role="status" aria-live="polite"></p>
+            <button id="resetBtn" class="small-btn">Reset to default class list</button>
+            <p><a href="index.html">Back to dashboard</a></p>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/users.js"></script>
+    <script src="js/classes.js"></script>
+</body>
+</html>
